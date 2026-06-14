@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Задача 6. Модальное окно</title>
+  <style>
+    .overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+    .overlay.open {
+      display: flex;
+    }
+    .modal {
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <button id="openBtn">Открыть окно</button>
+
+  <div class="overlay" id="overlay">
+    <div class="modal">
+      <p>Это модальное окно</p>
+      <button id="closeBtn">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="task6.js"></script>
+</body>
+</html>
